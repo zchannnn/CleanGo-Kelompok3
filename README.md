@@ -1,16 +1,24 @@
-# cleango_laundry
+# CleanGo Laundry
 
-A new Flutter project.
+Aplikasi mobile pemesanan laundry antar-jemput (Flutter + API PHP/MySQL).
 
-## Getting Started
+## Fitur
 
-This project is a starting point for a Flutter application.
+- Pelanggan: registrasi, login, pesan jemput, lacak status, bayar
+- Kurir: daftar tugas, input berat, ubah status
+- Admin: tugaskan kurir, verifikasi pembayaran, kelola kurir (tambah, ubah, hapus)
 
-A few resources to get you started if this is your first Flutter project:
+## Cara menjalankan
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1. flutter pub get
+2. Atur kBaseUrl di lib/api.dart
+3. flutter run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Anggota kelompok
+
+- Alia Intan Syaharani (2023020292)
+- Alya Amanda (2023020492)
+- Dini Rahmadani Nst (2023020261)
+- Silvi Alfriani (2023020397)
+- Vivia Elmalia Rahman (2023020105)
+- Zakiyyah Putri Nazhifah (2023020247)
